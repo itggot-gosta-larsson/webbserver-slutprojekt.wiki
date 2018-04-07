@@ -31,4 +31,16 @@ Ingenting speciellt
 
 Börja jobba på att få fram en fungerande prototyp.
 
-## 3/29
+## 4/7
+
+### Vad har jag gjort?
+
+Arbetat fram en grundläggande web-applikation som ska utvidgas.
+
+### Vad var svårt / Vad hade jag problem med?
+
+Nada.
+
+### Vad ska jag göra nästa gång?
+
+Bygga på registering samt login funktioner.

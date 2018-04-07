@@ -43,4 +43,4 @@ Nada.
 
 ### Vad ska jag göra nästa gång?
 
-Bygga på registering samt login funktioner.
+Bygga på registering samt login funktionerna.
